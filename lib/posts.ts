@@ -154,6 +154,15 @@ export function getAllPosts(lang: "ko" | "en" = "ko"): PostMeta[] {
     });
 }
 
+/**
+ * 고정 여부를 무시한 순수 날짜순(최신순). 고정 글은 목록 화면에서만 맨 위에 올라가야 하고,
+ * 사이트맵·RSS·이전/다음 글처럼 "언제 썼나"가 기준인 곳에 쓰면 날짜가 틀어진다
+ * (고정 글이 7월 글이라 사이트 전체가 7월 이후 갱신이 없는 것처럼 보였다).
+ */
+export function getPostsByDate(lang: "ko" | "en" = "ko"): PostMeta[] {
+  return [...getAllPosts(lang)].sort((a, b) => (a.date < b.date ? 1 : -1));
+}
+
 export function getAllTags(): Array<{ tag: string; count: number }> {
   const counts = new Map<string, number>();
   for (const post of getAllPosts()) {
@@ -179,15 +188,12 @@ export async function getPost(slug: string, lang: "ko" | "en" = "ko"): Promise<P
   return { ...meta, html };
 }
 
-/**
- * 글 하단 이전/다음 링크용. 순수 날짜순으로 잇는다 — 고정 글은 목록에서만 맨 위에
- * 올라가고, 여기서는 자기 날짜 자리에 둔다(안 그러면 최신 글의 "다음 글"이 고정 글이 된다).
- */
+/** 글 하단 이전/다음 링크용. 날짜순으로 잇는다(고정 글도 자기 날짜 자리에 둔다). */
 export function getAdjacent(slug: string, lang: "ko" | "en" = "ko"): {
   prev: PostMeta | null;
   next: PostMeta | null;
 } {
-  const posts = [...getAllPosts(lang)].sort((a, b) => (a.date < b.date ? 1 : -1));
+  const posts = getPostsByDate(lang);
   const i = posts.findIndex((p) => p.slug === slug);
   if (i === -1) return { prev: null, next: null };
   return {

@@ -1,4 +1,4 @@
-import { getAllPosts } from "@/lib/posts";
+import { getPostsByDate } from "@/lib/posts";
 import { site } from "@/site.config";
 
 // 정적 내보내기에서도 빌드 타임에 한 번 생성되도록 고정한다.
@@ -12,7 +12,8 @@ const escapeXml = (s: string) =>
     .replace(/'/g, "&apos;");
 
 export function GET() {
-  const posts = getAllPosts();
+  // 피드는 발행 순서다. 고정 글이 맨 앞에 오면 lastBuildDate 가 그 글 날짜로 굳는다.
+  const posts = getPostsByDate();
   const updated = posts[0]?.date;
 
   const items = posts
