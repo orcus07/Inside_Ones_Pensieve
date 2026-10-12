@@ -7,6 +7,7 @@ import { Suspense, useState } from "react";
 import type { PostMeta } from "@/lib/types";
 import { formatDate } from "@/lib/utils";
 import { site } from "@/site.config";
+import { usePaginationSwipe } from "@/lib/usePaginationSwipe";
 
 const POSTS_PER_PAGE = 4;
 
@@ -92,6 +93,7 @@ function TagView({ lang, allPosts, visibleTag, requestedPage, setLang, goToPage 
   const totalPages = Math.max(1, Math.ceil(allPosts.length / POSTS_PER_PAGE));
   const currentPage = Math.min(requestedPage, totalPages);
   const posts = allPosts.slice((currentPage - 1) * POSTS_PER_PAGE, currentPage * POSTS_PER_PAGE);
+  const swipeRef = usePaginationSwipe(currentPage, totalPages, goToPage);
 
   const pageNumbers = (() => {
     const half = 2;
@@ -120,7 +122,7 @@ function TagView({ lang, allPosts, visibleTag, requestedPage, setLang, goToPage 
           </div>
         </div>
 
-        <ul className="post-list">
+        <ul className="post-list swipe-pages" ref={swipeRef}>
           {posts.map((post) => {
             const isNew = Date.now() - new Date(post.date).getTime() < 7 * 24 * 60 * 60 * 1000;
             return (

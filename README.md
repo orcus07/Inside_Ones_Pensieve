@@ -100,3 +100,11 @@ site.config.ts       제목·설명·도메인·링크
   `prefers-color-scheme` 으로 고른다. 토글이 없으니 초기 렌더 깜빡임도 없다.
 - **`trailingSlash: true`.** 정적 호스팅에서 `/blog/foo` 가
   `/blog/foo/index.html` 로 해석되게 하려는 것이다. 끄면 호스팅에 따라 404가 난다.
+
+## 글 목록 스와이프 (2026-10-12)
+
+홈과 태그별 글 목록에서 왼쪽 스와이프는 다음 페이지, 오른쪽은 이전 페이지다.
+기존 goToPage를 사용하므로 언어·태그 경로와 숫자 내비게이션 동작을 유지한다.
+공통 구현: lib/usePaginationSwipe.ts. 첫/마지막 페이지는 순환하지 않는다.
+세로 스크롤·핀치 확대·화면 가장자리 브라우저 이동을 보존하고, 스와이프 직후 글 링크가 잘못 열리지 않게 한다.
+검증: node scripts/test-pagination-swipe.mjs 및 npm run build. 실제 모바일 터치 체감은 별도 확인이 필요하다.

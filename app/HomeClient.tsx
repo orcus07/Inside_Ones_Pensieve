@@ -8,6 +8,7 @@ import { Suspense, useState } from "react";
 import type { PostMeta } from "@/lib/types";
 import { formatDate } from "@/lib/utils";
 import { site } from "@/site.config";
+import { usePaginationSwipe } from "@/lib/usePaginationSwipe";
 
 function SocialIcon({ icon }: { icon: string }) {
   if (icon === "github") return (
@@ -66,6 +67,7 @@ function HomeView({ lang, allPosts, currentPage, setLang, goToPage }: HomeViewPr
 
   const totalPages = Math.ceil(allPosts.length / POSTS_PER_PAGE);
   const posts = allPosts.slice((currentPage - 1) * POSTS_PER_PAGE, currentPage * POSTS_PER_PAGE);
+  const swipeRef = usePaginationSwipe(currentPage, totalPages, goToPage);
 
   return (
     <div className="shell">
@@ -105,7 +107,7 @@ function HomeView({ lang, allPosts, currentPage, setLang, goToPage }: HomeViewPr
             {lang === "en" ? "No posts yet." : "아직 쓴 글이 없다."}
           </p>
         ) : (
-          <ul className="post-list">
+          <ul className="post-list swipe-pages" ref={swipeRef}>
             {posts.map((post) => {
               const isNew = (Date.now() - new Date(post.date).getTime()) < 7 * 24 * 60 * 60 * 1000;
               return (
