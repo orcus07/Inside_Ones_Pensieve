@@ -2,7 +2,7 @@
 title: The Answer Is Already Decided
 date: 2026-10-17
 summary: The answer is settled, so all you have to do is the work?
-tags: [Essay]
+tags: [Essay, How I Work]
 ---
 
 Sometimes I have to support a conclusion that's already been decided. Often, it looks as though gut feeling came before careful reasoning. How can I make that work meaningful?
