@@ -19,6 +19,16 @@ Still, the urge to try keeps coming back. Just when I've forgotten it, it shows 
 
 I'm truly lucky. I have someone who'll do whatever I suggest with me, and someone who believes in me no matter what I do.
 
-I think I'll be a “tried-it” youth. If it doesn't work out, so be it. Even if I'm the first one eliminated on The Devil's Plan, Netflix's survival game show, I want to be the kind of person who opens the red door and makes it at least as far as exile. Being young isn't about age, and it isn't about resting for lack of work. It's about diving headfirst into the world.
+I think I'll be a “tried-it”[^1] youth. If it doesn't work out, so be it. Even if I'm the first one eliminated on The Devil's Plan, Netflix's survival game show, I want to be the kind of person who opens the red door and makes it at least as far as exile. Being young isn't about age, and it isn't about resting for lack of work. It's about diving headfirst into the world.
 
 ![Persimmons left on bare branches](/images/haebwasseo_cheongnyeon-1.jpg)
+
+---
+
+[^1]: Grow my own brand on Threads with growth marketing, and pivot if it isn't working
+
+    Run a second session of my book club
+
+    Sketch out a space business, and go to a real-estate meetup
+
+    Check out an LP bar and a stand-up comedy show
