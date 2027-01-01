@@ -1,12 +1,12 @@
 ---
-title: "An Incompetent Science Major's AI News Clipping"
+title: "A Science Misfit's AI News Clipping"
 date: 2026-01-24
 summary: "AI bubble? No way, things are only going to get busier."
 tags: [AI, Tech]
 ---
 
 I've structured Jensen Huang's interview in original/translated quote format. The conclusions can probably be summarized into two points.
-1. **AI will reduce tasks and allow us to focus on purpose when we work.**
+1. **AI will reduce tasks and let us focus on the purpose of our work.**
 > A job has tasks and has purpose
 > A job has **tasks** and **purpose**.
 > And in the case of a radiologist, the task is to study scans, but the purpose is to diagnose disease, and to research, and and that exactly, and they’re doing research

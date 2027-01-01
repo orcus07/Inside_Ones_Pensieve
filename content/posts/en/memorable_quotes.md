@@ -17,12 +17,12 @@ Three magical questions that can help you have meaningful conversations with any
 * "What have you been up to these days?"
 * "Is there anything I can help you with?"
 
-Source: [실패를 통과하는 일 아홉번째 레터](https://stibee.com/api/v1.0/emails/share/41dyAshfoMu1SkTr4zBBPAIBJB-dFyU)
+Source: [Passing Through Failure, Letter 9](https://stibee.com/api/v1.0/emails/share/41dyAshfoMu1SkTr4zBBPAIBJB-dFyU)
 
 * * *
 
-Some things just keep happening repeatedly. But if you try to solve them with tricks, that problem will remain a problem until you truly solve it. The shortcut is to directly confront the difficult issues we face—it's about striving to completely eliminate that problem as a variable. Then, later, you'll be able to do bigger things.
+Some things just keep happening repeatedly. But if you just find a clever way around them, they'll keep being a problem until you actually solve them. The real shortcut is to face the hard problem in front of you head-on and get through it. To work at it until it's no longer a variable at all. Then, later, you'll be able to do bigger things.
 
 Source: BZCF, InBody Chairman Interview
 
-[인바디 회장님 모셨습니다 — BZCF | 비즈까페](https://www.youtube.com/watch?v=OqKCa7wlIDk)
+[An Interview with InBody's Chairman — BZCF](https://www.youtube.com/watch?v=OqKCa7wlIDk)

@@ -1,8 +1,9 @@
 ---
 title: "Preface: The Technological Republic"
 date: 2025-10-28
-summary: "Hard Power, Soft Belif, and the Future of the West"
+summary: "Hard Power, Soft Belief, and the Future of the West"
 tags: [AI, Tech]
+cover: "/images/korgnas_the_technological_republic_cover.jpg"
 ---
 
 To those who seek to move the hearts of others and know their own.
@@ -25,6 +26,6 @@ Fundamentalists rush in where liberals fear to tread.
 
 Liberals hesitate, fundamentalists act.
 
-“Michel Sandel”
+“Michael Sandel”
 
 ( Fools rush in where angels fear to tread. )

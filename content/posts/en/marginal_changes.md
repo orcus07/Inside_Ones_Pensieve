@@ -1,14 +1,14 @@
 ---
-title: "The Power of Small Decisions"
+title: "Small Decisions"
 date: 2025-12-04
-summary: "How small, seemingly insignificant choices can lead to profound shifts in habits and outcomes."
+summary: "Marginal Changes"
 tags: [Essay]
 cover: "/images/marginal_changes_cover.jpg"
 ---
 
 1. I decided to only play YouTube videos that offer something to learn.
 2. I ended up unsubscribing from or organizing channels that were just entertaining but lacked substance.
-3. Even if there's resistance, I always click on good videos.
+3. Even when I don't feel like it, I always click on the good videos.
 4. I keep them playing in the background, whether I'm actively listening or not.
 5. After a few days, the algorithm changed and started recommending educational videos.
 6. Even with videos playing in the background, the act of watching them no longer feels trivial, so I don't click on YouTube as often.

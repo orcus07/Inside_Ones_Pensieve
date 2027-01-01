@@ -6,7 +6,7 @@ tags: [Essay]
 cover: "/images/endangered_love_cover.png"
 ---
 
-I stumbled upon something called the Secretary Problem. It's a thought experiment where you interview several candidates one by one to hire a secretary, but you can't go back and choose a candidate you've already passed on.
+I stumbled upon something called the Secretary Problem. It's a thought experiment[^1] where you interview several candidates one by one to hire a secretary, but you can't go back and choose a candidate you've already passed on.
 
 According to mathematical proof, the optimal strategy is to interview 37% of the total candidates, and then hire the first person who's better than anyone you've seen so far. So, to find the best secretary, I only need to meet 37% of them, right?
 
@@ -16,11 +16,11 @@ Unfortunately, this strategy only gives you about a 35% chance of hiring the abs
 
 But I wasn't very satisfied with that conclusion. Why not?
 
-It's because I was mostly the me I already knew. It was extremely rare for me to be surprisingly excellent in an unexpected way. Rediscovering myself as handsome, cool, and lovable usually happened through others. So, if possible, I'd want the person looking at me to see me as the best. Rather than choosing me because they're used to a situation where only second-bests are left, thinking, "This is good enough." 2 Crucially, love isn't about stopping at a mathematically optimal moment; it's a realm of human emotion and intuition.
+Because most of the time, I was just the me I already knew. It was extremely rare for me to be surprisingly excellent in an unexpected way. Rediscovering myself as handsome, cool, and lovable usually happened through others. So, if possible, I'd want the person looking at me to see me as the best. Rather than choosing me because they're used to a situation where only second-bests are left, thinking, "This is good enough."[^2] Crucially, love isn't about stopping at a mathematically optimal moment; it's a realm of human emotion and intuition.
 
 Long ago, love, like Prometheus's fire, brought warm happiness to everyone just by its existence. But now, it seems this kind of love is truly endangered.
 
-Now, we only share a certain amount of time with each other. We're temporarily connected by some occasion, in some place, with some thing, but in reality, we don't know each other well. The space where we can open our hearts and talk, where sincerity and love can spread, seems to be narrowing to a safe range determined by something or someone we don't even know. When someone bravely expresses their true feelings, I hope the people around them don't find it so unfamiliar, awkward, or embarrassing to call it sincerity, but rather a shell. I hope it's a comfortable environment where even laughter is careful, lest it wound that small act of courage.
+Now, we only share a certain amount of time with each other. We're temporarily connected by some occasion, in some place, with some thing, but in reality, we don't know each other well. The space where we can open our hearts and talk, where sincerity and love can spread, seems to be narrowing to a safe range determined by something or someone we don't even know. When someone finds the courage to say what they really feel, I hope the people around them don't call it an empty shell just because sincerity has become so unfamiliar, so awkward and embarrassing to name. I hope they're gentle enough to be careful even with their laughter, in case it wounds that small act of courage.
 
 Back in the day. They say each person had one love. An endangered love that humanity will lose tomorrow. ~~(Lee Chan-hyuk is truly a genius. Let Chan-hyuk do whatever he wants)~~
 
@@ -28,6 +28,6 @@ Back in the day. They say each person had one love. An endangered love that huma
 
 ---
 
-[^1]: The Secretary Problem is a classic thought experiment in Optimal Stopping Theory. [Reference: Github](https://partrita.github.io/posts/Optimal_stop/)
+[^1]: The Secretary Problem is a classic thought experiment in Optimal Stopping Theory. It explores strategies for making the mathematically best choice. [Reference: Github](https://partrita.github.io/posts/Optimal_stop/)
 
-[^2]: This expression is borrowed from the works of Lee Seul-a (일간 이슬아).
+[^2]: I borrowed this expression from *Daily Lee Seul-a*, by the writer Lee Seul-a.

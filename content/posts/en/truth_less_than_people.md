@@ -1,5 +1,5 @@
 ---
-title: "Inequalities and a Slanted Question"
+title: "Inequality Signs and a Slanted Question"
 date: 2026-08-30
 summary: "Truth < People"
 tags: [Essay, How I Work]
@@ -13,11 +13,11 @@ When my head is clearest, I spread out a sheet of paper and jot down whatever co
 
 On the lower part of the page a question was written at a slant.
 
-"Did I secretly want my work to be praised?"
+"Was I hoping my work would be praised, without even realizing it?"
 
-It was after I felt bothered by feedback I’d received at work.
+Some feedback I’d received at work had been bothering me.
 
-Hearing the words made me feel bad. My first reaction was to doubt myself. Wasn't what I wanted not feedback but praise? Was I uncomfortable because the reply differed from what I'd hoped to hear?
+Hearing the words made me feel bad. My first reaction was to doubt myself. Maybe what I'd wanted to hear wasn't feedback but praise. Was I uncomfortable because the reply differed from what I'd hoped to hear?
 
 But that alone didn't explain why the way it was said kept lingering.
 
@@ -29,11 +29,11 @@ And beneath it I drew two inequalities.
 
 > `Truth > People`
 
-It's the way of correcting by saying, "That's wrong," when you find a mistake.
+When you find a mistake, you correct it outright: "That's wrong."
 
 > `Truth < People`
 
-It's the way of asking, "Could it be phrased like this?" about the same words.
+You make the same point as a question: "Could it be phrased like this?"
 
 I'm more comfortable with the second. Still, I don't think the first is wrong. Hurtful words and wrong words are different. Even if it's a bit uncomfortable, if it can bring me closer to the truth, I need the chance to hear it.
 
@@ -47,7 +47,7 @@ One person's honesty becomes someone else's job.
 
 I wrote that down as the cost of communication.
 
-I mentally placed the person who gave me feedback somewhere between an editor and a critic. This wasn't about their job title; it was a metaphor to help me think whether they were trying to help revise the work or merely stopping at pointing out faults.
+I mentally placed the person who gave me feedback somewhere between an editor and a critic. This wasn't about their job title; it was a metaphor to help me work out whether they were trying to improve the work with me or had stopped at pointing out what was wrong.
 
 Of course, that boundary isn't always clear. I might have been the one who took comments about the work as an evaluation of my ability or intentions as a whole. In that case, I want to guard myself before accepting the feedback.
 
@@ -57,7 +57,7 @@ Maybe it was both.
 
 I wanted my work to be praised, and that feedback also carried an unnecessary cost of communication. Just because one is true doesn't make the other disappear.
 
-I can acknowledge and learn that there are many things to fix in my work.
+There's a lot to fix in my work, and I can simply admit that and learn from it.
 
 Separately, I can reconsider whether that feedback was good feedback.
 
