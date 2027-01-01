@@ -11,10 +11,10 @@ Or it's a book like a famous hiking trail. The first time, you call out, "So thi
 
 New things that people around me call famous, call good, catch my interest quickly and easily. But to keep enjoying, cheering for, and protecting what I already love is something special. So it's a wonderful thing that the second or third time can be better than the first.
 
-On this reading hike, what came closer to me was Zen, with me placed at its center, and epistemology. Not the MBTI type I'd like to be, but the pure, bare me, with the years I've lived and the inertia stripped away — what is that? Why do I want to share the thoughts that come up when I read a book with someone? What kind of exchange with these people, or what words and thoughts of my own, would let me answer that question?
+On this trip up the trail, what spoke to me more was Zen, with myself at the center, and epistemology. Not the MBTI type I'd like to be, but the pure, bare me, with the years I've lived and the inertia stripped away — what is that? Why do I want to share the thoughts that come up when I read a book with someone? What kind of exchange with these people, or what words and thoughts of my own, would let me answer that question?
 
-I, too, have thought of myself as someone who goes to 80 percent. But the remaining 20 percent, as I see it, isn't losing interest. I think it's acceptance. Rather than a hawk charging at its prey with 200 percent of its heart, it's keeping a receptive brain, one that can take in anything. And still not wanting to lose myself, my taste, and my senses. I think it's that kind of state.
+I, too, have thought of myself as someone who goes to 80 percent. But the remaining 20 percent, as I see it, isn't losing interest. I think it's acceptance. Rather than a hawk charging at its prey with 200 percent of its heart, it's keeping a mind open enough to take in anything. And still not wanting to lose myself, my taste, and my senses. I think it's that kind of state.
 
-To borrow the book's word, it's a state of *yarak*. That's exactly it.
+The book has a word for this state: *yarak*. That's exactly it.
 
 ![](/images/i_too_thought_i_was_an_80_percenter-1.jpg)
