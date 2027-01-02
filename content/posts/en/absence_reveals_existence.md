@@ -16,7 +16,7 @@ That's why I want to be sincere with the people around me, today. It's what I fe
 
 On a day I fail to do that, I think I'd accept being unanimously found guilty of omission.
 
-I open the door, hoping we live well even through the days that change us little by little. If we are not pushed along but move forward of our own accord, that is enough for me. Until we find each other again someday, after all the winding paths.
+I hold the door open for them, hoping they live well through days that will now look a little different for each of us. If they weren't pushed out and stepped forward on their own, that is enough for me. Until we meet again someday, after all the winding paths.
 
 See u when I see u
 

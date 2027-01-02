@@ -30,7 +30,7 @@ Working with their heads is just too hard for them.
 
 They only know how to do their part—working honestly with their two hands and their backs until they get calluses.
 
-Fools just keep enduring and living, yet they end up supporting everyone, and everyone flocks to them.
+Fools just keep enduring and living, yet Ivan ends up supporting everyone, and everyone flocks to him.
 
 What makes the impossible happen isn't some vague wish—it's working hard and being your own person.
 

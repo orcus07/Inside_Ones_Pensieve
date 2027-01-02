@@ -1,20 +1,20 @@
 ---
-title: "Everyone Knows When It's Over in Hindsight"
+title: "Everybody Knows, in Hindsight"
 date: 2025-11-07
-summary: "Hindsight is always 20/20, but moving forward is the real challenge."
+summary: "Hindsight is always 20/20"
 tags: [Essay]
 ---
 
-Looking back or observing your surroundings is easy. Moving forward—that's the hard part.
+Looking back, or looking around, is easy. Moving forward is the hard part.
 
-If everything seems appealing, it's likely because you don't truly know what you want.
+If this and that all look good to you, you don't really know what you want.
 
-Consistently put yourself on the timeline every day, thinking and writing, connecting with your inner self.
+Every day, keep putting yourself on the axis of time. Think, write, and get in touch with yourself.
 
-Sharpen your tastes and essence, focus on your own desires, not those of others.
+Hone your taste and your own grain until they're sharp. Focus on yourself, not on other people, and want what you want.
 
-In a world where AI does everything for us, what if everything is better than me?
+In a world where they say AI will do anything for you, so what if everything is better than me?
 
-Enjoying what you accomplish with your own hands—that's what it means to be a Human Being.
+Enjoying the things you do with your own hands — that must be what a Human Being is.
 
 We taste a diverse flavour of everything

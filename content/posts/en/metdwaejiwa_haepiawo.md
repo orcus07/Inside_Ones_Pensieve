@@ -5,7 +5,7 @@ summary: "A hog rider and a good stretch for the head"
 tags: [Essay]
 ---
 
-My neighborhood is basically a mountain. Walking paths wrap around it like a soft blanket, and little outdoor gyms pop up here and there — it’s a nice place to live. I’m on a high floor, so I can enjoy the view from home. Then, out of nowhere, I get this urge to meet a wild boar in person. I imagine it with thick, coarse bristles, sharp enough to poke through my pants, and a warm-toned gray would be perfect. For some reason, I feel like if I met this creature, I could just leap on it like that grandfather who rode a boar on Animal Farm — snap, hop on. Even if I only rode it sometimes, it would feel as comfortable as a Ddareungi (Seoul’s public bike), and we’d thump-thump straight to the station.
+My neighborhood is basically a mountain. Walking paths wrap around it like a soft blanket, and little outdoor gyms pop up here and there — it’s a nice place to live. I’m on a high floor, so I can enjoy the view from home. Then, out of nowhere, I get this urge to meet a wild boar in person. I imagine it with thick, coarse bristles, sharp enough to poke through my pants, and a warm-toned gray would be perfect. For some reason, I feel like if I met this creature, I could just leap on it like that boar-riding grandfather on TV, a real-life Hog Rider — snap, hop on. Even if I only rode it sometimes, it would feel as comfortable as a Ddareungi (Seoul’s public bike), and we’d thump-thump straight to the station.
 
 [(ENG CC) 대박... 멧돼지를 아들로 삼은 할아버지 | KBS 주주클럽 050410 방송](https://www.youtube.com/watch?v=fANsFnkaX-U)
 

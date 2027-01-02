@@ -13,7 +13,7 @@ What's the marketing secret to growing a side project to over 60K followers? It'
 
 That was it. Dobomapo was born and raised in Mapo, a district in Seoul. From the perspective of a local resident, he poured his heart into asking himself questions "every single day," trying to reach out and connect. Six months passed, then a year. One day, someone gave him a shout-out, and before he knew it, he had become a local creator.
 
-There are so many things we can start. It's better to do something than to be a perfect slacker—that's how your perspective becomes clear and solid. Your strength, your standards, what makes you special — it all comes from you. Whether copycats emerge or the algorithm shifts to favor Reels, you just give yourself over to time and lose yourself in the work. Next to an attitude of genuine, consistent dedication to yourself, growth hacking and AARRR metrics didn't really matter much.
+There are so many things we can start. It's better to do something, anything, than to wait for perfect and never start—that's how your perspective becomes clear and solid. Your strength, your standards, what makes you special — it all comes from you. Whether copycats emerge or the algorithm shifts to favor Reels, you just give yourself over to time and lose yourself in the work. Next to an attitude of genuine, consistent dedication to yourself, growth hacking and AARRR metrics didn't really matter much.
 
 * * *
 
